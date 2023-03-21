@@ -6,13 +6,13 @@ This repository modifies the default `docker-compose.yml` file of the forked rep
 
 ### Branches and life cycles
 
-`master`
+#### `master`
 
 A perfect copy of the upstream `master` branch.
 
 It can be synced regularly with the upstream, no other modification is expected.
 
-`tournesol-deployment`
+#### `tournesol-deployment`
 
 The branch that must be tagged and used to deploy Plausible Analytics on our infrastructure.
 
