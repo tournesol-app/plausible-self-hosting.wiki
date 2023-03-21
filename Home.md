@@ -8,9 +8,9 @@ This repository modifies the default `docker-compose.yml` file of the forked rep
 
 `master`
 
-A copy of the upstream `master` branch.
+A perfect copy of the upstream `master` branch.
 
-It can be synced regularly with the upstream, no other modification are expected.
+It can be synced regularly with the upstream, no other modification is expected.
 
 `tournesol-deployment`
 
