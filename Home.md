@@ -24,14 +24,22 @@ New feature branches should be created from `tournesol-deployment`, be reviewed,
 
 ### Releases
 
-The `tournesol-deployment` should be tagged. Those tags will be used by our deployment recipe.
+Releases are created by tagging the branch `tournesol-deployment`.
 
 #### How to create a new release?
 
-Use the command `git tag -a` to create new tag and annotate it with a concise message. The tag must follow the pattern `yyyy.mm.dd`.
+Use the command `git tag -a` to create new tag and annotate it with a concise message. The tag must follow the pattern `<yyyy>.<mm>.<dd>`.
 
 Example with a tag created the 2nd of March 2023
 
-```
+```bash
 git tag -a 2023.03.02
+
+# When several tags are created the same day, append a digit starting at1:
+git tag -a 2023.03.02-1
+git tag -a 2023.03.02-2
 ```
+
+#### Deploy a new release
+
+Configure your deployment system to use the desired tag.
