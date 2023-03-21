@@ -30,12 +30,12 @@ Releases are created by tagging the branch `tournesol-deployment`.
 
 Use the command `git tag -a` to create new tag and annotate it with a concise message. The tag must follow the pattern `<yyyy>.<mm>.<dd>`.
 
-Example with a tag created the 2nd of March 2023
+Example with a tag created the 2nd of March 2023:
 
 ```bash
 git tag -a 2023.03.02
 
-# When several tags are created the same day, append a digit starting at1:
+# When several tags are created the same day, append a digit starting at 1:
 git tag -a 2023.03.02-1
 git tag -a 2023.03.02-2
 ```
