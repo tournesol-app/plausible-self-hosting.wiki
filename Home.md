@@ -1,10 +1,5 @@
 # The Tournesol configuration of Plausible Analytics
 
-**Table of Content**
-
- - [Description](#description)
- - [Releases](#releases)
-
 ### Description
 
 This repository modifies the default `docker-compose.yml` file of the forked repository to adapt it to the Tournesol infrastructure.
